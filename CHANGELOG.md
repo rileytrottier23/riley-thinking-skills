@@ -2,6 +2,8 @@
 
 Newest first.
 
+- 2026-11-30 — Weekly tidy: `anthropic-example-skills` marketplace description no longer lists the removed `algorithmic-art`, `brand-guidelines` and `slack-gif-creator`. 19 skills total.
+
 - 2026-11-25 — Removed vendored `algorithmic-art`, `brand-guidelines` and `slack-gif-creator` (unused). Rewrote the descriptions of `chess-coach`, `decision-partner` and `visual-output` so they trigger in the situations they were missing (chess books and subscriptions, product comparisons before buying, every multi-part reply). 19 skills total.
 
 - 2026-11-04 — Weekly tidy: `mine/avoid-ai-writing` sensitivity check no longer names a specific employer. 22 skills total.

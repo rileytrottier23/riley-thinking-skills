@@ -20,7 +20,7 @@
     },
     {
       "name": "anthropic-example-skills",
-      "description": "Example skills from anthropics/skills (Apache 2.0): doc co-authoring, internal comms, algorithmic art, brand guidelines, theme factory, Slack GIF creator, Claude Academy guide, discernment nudge.",
+      "description": "Example skills from anthropics/skills (Apache 2.0): doc co-authoring, internal comms, theme factory, Claude Academy guide, discernment nudge.",
       "source": "./",
       "strict": false,
       "skills": [
