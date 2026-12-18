@@ -13,7 +13,7 @@ Works on any of the three skill repos, which all share the same layout:
 Usage:
     python3 update_readme.py <repo-root> [--added mine/my-skill]
                             [--added vendored/anthropic/foo]
-                            [--updated mine/chess-coach]
+                            [--updated mine/decision-partner]
                             [--desc "one-line description for the README table"]
                             [--bump patch|minor|major] [--check]
 

@@ -56,7 +56,7 @@ If he reports large daily hours or practising every day without a break, raise i
 
 ## Composing with his other skills
 
-He has `chess-coach` and `french-tutor` installed — both are live practice projects. This skill sets the structure around them: which component this month, what the feedback loop is, what the check-in cadence is. Hand the actual coaching to those skills and stay out of their way.
+This skill sets the structure around a practice project: which component this month, what the feedback loop is, what the check-in cadence is. When a dedicated coaching skill for the subject is installed, hand the actual coaching to it and stay out of its way.
 
 ## Never
 
