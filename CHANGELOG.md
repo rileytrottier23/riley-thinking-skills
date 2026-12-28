@@ -2,6 +2,8 @@
 
 Newest first.
 
+- 2026-12-28 — Removed `mine/checker-agent`, `mine/decision-partner`, `mine/decision-review`, `mine/diagnose-broken-integration` and `mine/practice-partner`: none loaded once since usage logging began (2026-10-07). 10 skills total. (v1.8.0)
+
 - 2026-12-18 — Removed `mine/canadian-financial-modeler`, `mine/chess-coach`, `mine/french-tutor` and `mine/reflection-partner`: none loaded once since usage logging began (2026-10-07). `practice-partner` no longer points to chess-coach and french-tutor. 15 skills total. (v1.7.0)
 
 - 2026-11-30 — Weekly tidy: `anthropic-example-skills` marketplace description no longer lists the removed `algorithmic-art`, `brand-guidelines` and `slack-gif-creator`. 19 skills total.
